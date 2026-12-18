@@ -13,6 +13,9 @@
 - تجربة واقع معزز بالكاميرا
 - خريطة للوصول إلى المواقع
 
+## رابط التصميم
+[اضغط هنا لمشاهدة تصميم Figma](https://www.figma.com/design/WoIQRaD2OhI3GwjUJLM58v/Histora---UI-Design?node-id=0-1&t=ZazoTIjA6MXTCO8I-1)
+
 ## التقنيات المستخدمة
 - Figma لتصميم الواجهات
 - Unity لتطوير التطبيق
